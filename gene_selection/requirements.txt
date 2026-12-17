@@ -1,0 +1,8 @@
+numpy
+pandas
+openpyxl
+scipy
+matplotlib
+seaborn
+scikit-learn
+upsetplot
